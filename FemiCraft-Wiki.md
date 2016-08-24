@@ -13,9 +13,18 @@ We decided not to upload photos of the clothes here because they take up a lot o
 In the future will be added new types of clothes (not just underwear), and also completely redesigned its system!
 
 Were changed texture of zombies! They are very similar to heroine, but with a green body, darker eyes and hair. They occur with different hair color.
+
 ![](https://pp.vk.me/c630724/v630724392/4b664/bjftJ9U-_FM.jpg)
 ![](https://pp.vk.me/c630724/v630724392/4b66c/IoJGxx7RpRA.jpg)
 
 Also, we have the possibility to choose the hair color of the heroine in "Hair color" (Formerly "Texture Packs"). And hair color of the heroine does not affect the color of zombies!
 ![](https://pp.vk.me/c630119/v630119392/4e44e/qlKAh--FyDU.jpg)
 
+Has been completely redesigned swords... Now they are knives. We have got 5 knives - Diamond, Gold, Iron, Stone and Wood. However, you can only craft one knife - iron, new and slightly simplified crafting... soon all the knives except the iron would be removed forever and any way to get them will not work - either in the creative or cheats.
+![](https://pp.vk.me/c630724/v630724392/4b691/F-u64RwNjmg.jpg)
+
+With the introduction of the knives there was a problem that the knife became the weapon not only of the heroine but also PigZombie (PigZombie was with a Golden knife). Later weapons PigZombie was replaced by a special Golden sword that is different from the gold knife only slightly more powerful damage. You can knock out PigZombie. This is the only sword that can extract from FemiCraft and remember the good old for all MineCraft players swords. A future update will add a special achievement for getting one and only sword!
+
+Added mod Flatlands Extension" and mod "PaintingPickCrafted". Information about these mods can find themselves, but I will say the most important thing: we put in our client mod "CraftGuide", which allows you to view all the crafts, including the crafts of the installed on our client mods. So we don't post crafts from FemiCraft to the network - you can watch them with CraftGuide! Some crafts standard also MineCraft has been changed!
+
+Added many, many new food with realistic crafts. Some products for cooking fall out of the grass! Such a thing as salt, it is possible to find ore in the mines. Added new fuel for the stove - oil, which can be obtained by squeezing the reed. It generated energy as efficiently as it is to use the Blaze Rod in the oven.
