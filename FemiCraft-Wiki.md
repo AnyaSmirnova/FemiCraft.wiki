@@ -1,8 +1,8 @@
 ![](https://pp.vk.me/c630724/v630724392/4b5d5/U2vQX23P7po.jpg)
 
-Now FemiCraft is a huge client MineCraft 1.2.5 with built-in texture pack Faithful, with its own launcher, own global mod called "FemiCraft Mod". The client even has its own directory - ".femicraft"!
+FemiCraft is a huge client MineCraft 1.2.5 with built-in texture pack Faithful, with its own launcher, own global mod called "FemiCraft Mod". The client even has its own directory - ".femicraft"!
 
-But let me tell you about the formation of this client... In parallel, you will learn about many interesting things!
+Let me tell you about the formation of this client... In parallel, you will learn about many interesting things!
 
 So, it all started usually with the skin. The default skin has been completely redrawn and is made with a size of 128x64 pixels. Later was disabled skins since FemiCraft was intended only to play with standard skins.
 ![](https://pp.vk.me/c630724/v630724392/4b61d/qJIUJJcyDlo.jpg)
