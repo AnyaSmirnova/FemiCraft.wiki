@@ -28,7 +28,10 @@ With the introduction of the knives there was a problem that the knife became th
 
 Added mod Flatlands Extension" and mod "PaintingPickCrafted". Information about these mods can find themselves, but I will say the most important thing: we put in our client mod "CraftGuide", which allows you to view all the crafts, including the crafts of the installed on our client mods. So we don't post crafts from FemiCraft to the network - you can watch them with CraftGuide! Some crafts standard also MineCraft has been changed!
 
-Added many, many new food with realistic crafts. Some products for cooking fall out of the grass! Such a thing as salt, it is possible to find ore in the mines. Added new fuel for the stove - butter, which can be obtained by squeezing the reed. It generated energy as efficiently as it is to use the Blaze Rod in the oven.
+Added many, many new food with realistic crafts. Some products for cooking fall out of the grass! Such a thing as salt, it is possible to find ore in the mines. Added new fuel for the stove - butter, which can be obtained by squeezing the reed. It generated energy as efficiently as it is to use the Blaze Rod in the furnace.
 ![](https://pp.vk.me/c630119/v630119392/4e458/vkYvpqquGgU.jpg)
 
-We also made a movement in the direction of realism, making the falling block of the earth and plowed land. Block grass we did the falling block to avoid closure of blocks of the earth natural caves and numerous bugs due to this innovation. 
+We also made a movement in the direction of realism, making the falling block of the earth and plowed land. Block grass we did the falling block to avoid closure of blocks of the earth natural caves and numerous bugs due to this innovation. In the future there will be more realistic innovations. Perhaps we will take ideas from TFC, because to break a tree with your hands really weird...
+
+But the client development is not the end, but only begins to "boil"... 
+Thank you for your attention!
