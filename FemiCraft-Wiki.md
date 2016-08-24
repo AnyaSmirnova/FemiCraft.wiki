@@ -30,3 +30,5 @@ Added mod Flatlands Extension" and mod "PaintingPickCrafted". Information about 
 
 Added many, many new food with realistic crafts. Some products for cooking fall out of the grass! Such a thing as salt, it is possible to find ore in the mines. Added new fuel for the stove - butter, which can be obtained by squeezing the reed. It generated energy as efficiently as it is to use the Blaze Rod in the oven.
 ![](https://pp.vk.me/c630119/v630119392/4e458/vkYvpqquGgU.jpg)
+
+We also made a movement in the direction of realism, making the falling block of the earth and plowed land. Block grass we did the falling block to avoid closure of blocks of the earth natural caves and numerous bugs due to this innovation. 
