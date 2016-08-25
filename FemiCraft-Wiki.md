@@ -14,7 +14,6 @@ In the future will be added new types of clothes (not just underwear), and also 
 
 Were changed texture of zombies! They are very similar to heroine, but with a green body, darker eyes and hair. 
 They occur with different hair color.
-
 ![](https://pp.vk.me/c630724/v630724392/4b664/bjftJ9U-_FM.jpg)
 ![](https://pp.vk.me/c630724/v630724392/4b66c/IoJGxx7RpRA.jpg)
 
