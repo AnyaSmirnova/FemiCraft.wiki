@@ -7,16 +7,16 @@ FemiCraft has its own launcher and its own directory (".femicraft"), which symbo
 ![](https://pp.vk.me/c836335/v836335392/1f67b/PvmQDB2AP-s.jpg)
 ![](https://pp.vk.me/c836335/v836335392/1fac4/e6Xtx0VSGKo.jpg)
 
-You can dress her in different clothes. The clothing is completely redrawn and reduced in the characteristics of the armor from vanilla MIneCraft. It gives no protection and wears out quickly. In the future will add more clothes!
+As mentioned earlier, you can dress your character in different clothes. Clothes in FemiCraft is armor from vanilla MineCraft, but little changed. Craft clothing is more simpler than in the original MineCraft (New crafts you can see in the fashion CraftGuide, which is also installed in the client), but the clothes and no gives defense points, and quickly wear out like ordinary clothing. Realism, actually... ;) For quality skin and all clothes are made in the format of 128x64, all icons in the client are executed in the resolution of 32x32, and the client has a built-texture pack Faithful.
+
+![](https://pp.vk.me/c836335/v836335392/1f6b5/KqS12YsO2tw.jpg)
+
 To see how clothing looks on a player, click here:
 https://github.com/AnyaSmirnova/FemiCraft/wiki/The-clothing-on-the-player
 
+
 You can also choose her hair color in the special menu, which was previously used for texture packs...
 ![](https://pp.vk.me/c836332/v836332392/5d88/jdUcc6_yQW4.jpg)
-
-Unlike the heroine of a zombie have a green body, darker eyes and darker hair. They meet with a different hair color.
-![](https://pp.vk.me/c630724/v630724392/4b664/bjftJ9U-_FM.jpg)
-![](https://pp.vk.me/c630724/v630724392/4b66c/IoJGxx7RpRA.jpg)
 
 The villagers changed the texture and model. Now they look like the heroine and, like zombies, have different colors of hair.
 ![](https://pp.vk.me/c637919/v637919392/1a783/5ojjX2Od6Zk.jpg)
