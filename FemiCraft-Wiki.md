@@ -14,9 +14,9 @@ As mentioned earlier, you can dress your character in different clothes. Clothes
 To see how clothing looks on a player, click here:
 https://github.com/AnyaSmirnova/FemiCraft/wiki/The-clothing-on-the-player
 
+In addition to changing attire you can also choose the hair color of the heroine in the special menu, which was previously used for texture packs... a lot of effort and nerves spent on it to make the whole palette in this DAMN menu! But what a result!
 
-You can also choose her hair color in the special menu, which was previously used for texture packs...
-![](https://pp.vk.me/c836332/v836332392/5d88/jdUcc6_yQW4.jpg)
+
 
 The villagers changed the texture and model. Now they look like the heroine and, like zombies, have different colors of hair.
 ![](https://pp.vk.me/c637919/v637919392/1a783/5ojjX2Od6Zk.jpg)
