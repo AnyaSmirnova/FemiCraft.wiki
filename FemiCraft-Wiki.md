@@ -16,20 +16,9 @@ https://github.com/AnyaSmirnova/FemiCraft/wiki/The-clothing-on-the-player
 
 In addition to changing attire you can also choose the hair color of the heroine in the special menu, which was previously used for texture packs... a lot of effort and nerves spent on it to make the whole palette in this DAMN menu! But what a result!
 
+![](https://pp.vk.me/c836335/v836335392/1f9eb/CroLlYSvUaY.jpg)
+![](https://pp.vk.me/c836335/v836335392/1f9f4/Fh9aW4_Bumc.jpg)
 
+What is women's life without friends? In FemiCraft you will not be alone! You will always help the villagers. In addition, in the trunks of their forge you can find a very rare thing - "FemiCraft" knife.
 
-The villagers changed the texture and model. Now they look like the heroine and, like zombies, have different colors of hair.
-![](https://pp.vk.me/c637919/v637919392/1a783/5ojjX2Od6Zk.jpg)
-
-The knife is probably the "main" weapon of women, therefore, meet the knives in FemiCraft. Is a sword from MineCraft with changed texture! But available for crafting now only an iron knife, and PigZombie has a new, his own Golden sword, which you can try from him to take away.
-![](https://pp.vk.me/c836332/v836332392/5c2a/RZeSGwSIesg.jpg)
-
-The knife must be a kitchen, but that kitchen can be with the standard of food in MineCraft? No! Therefore, in FemiCraft added a lot of different food from burgers to salads. Some of the ingredients of the new food falling from the grass, and some are in the mines. Also among the food you can find a bottle of oil... You can use it as fuel for the stove!
-![](https://pp.vk.me/c637919/v637919392/1a796/q_5awrJCc2A.jpg)
-
-FemiCraft client based on realism, so it changed many of the standard craft (New crafts you can watch using the CraftGuide mod, which is already installed in the client for you), changed some physics blocks (Block of the dirt and plowed dirt fall down like sand), added a mod on knees heroine and mod "PaintingPickCrafted".
-
-Also added the client mod "Flatlands Extension".
-
-But the client development is not the end, but only begins to "boil"... 
-Thank for attention!
+![](https://pp.vk.me/c836335/v836335392/1f9fd/OrNcqcJN9KI.jpg)
