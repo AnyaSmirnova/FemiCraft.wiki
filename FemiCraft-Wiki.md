@@ -1,8 +1,11 @@
 ![](https://pp.vk.me/c630724/v630724392/4b5d5/U2vQX23P7po.jpg)
 
-FemiCraft is a huge client MineCraft 1.2.5 with my own mod and launcher... It is a project where you play as a woman and can dress her as you want, to live her life playing the game... Of course, FemiCraft different from the usual MineCraft, first, skin of the player.
-![](https://pp.vk.me/c630724/v630724392/4b61d/qJIUJJcyDlo.jpg)
-![](https://pp.vk.me/c630724/v630724392/4b626/WQOxk97kEK0.jpg)
+FemiCraft is a huge MineCraft client is quite old version 1.2.5. In this client you play as a girl and can dress her as you want, change her hair color to any color palettes, to cook many different food.
+
+FemiCraft has its own launcher and its own directory (".femicraft"), which symbolizes his independence from the usual MineCraft...
+
+![](https://pp.vk.me/c836335/v836335392/1f67b/PvmQDB2AP-s.jpg)
+![](https://pp.vk.me/c836335/v836335392/1fac4/e6Xtx0VSGKo.jpg)
 
 You can dress her in different clothes. The clothing is completely redrawn and reduced in the characteristics of the armor from vanilla MIneCraft. It gives no protection and wears out quickly. In the future will add more clothes!
 To see how clothing looks on a player, click here:
