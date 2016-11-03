@@ -22,3 +22,15 @@ In addition to changing attire you can also choose the hair color of the heroine
 What is women's life without friends? In FemiCraft you will not be alone! You will always help the villagers. In addition, in the trunks of their forge you can find a very rare thing - "FemiCraft" knife.
 
 ![](https://pp.vk.me/c836335/v836335392/1f9fd/OrNcqcJN9KI.jpg)
+
+All swords were replaced by the texture of the corresponding knives. We have got 5 knives - wooden, stone, iron, gold and diamond. In FemiCraft will crafted only one of these knife - iron. Will crafted it on a new, slightly simplified crafting. Further, for PigZombie was given a special sword so he didn't go with a Golden knife through hell. This sword is slightly stronger than the gold knife and the strength of the stone knife. This is the only sword in FemiCraft you can knock out PigZombie. Also FemiCraft there own brand knife - "FemiCraft" knife. It is, as mentioned earlier, the forges of the villages. The strength is equal to the diamond knife, so you can safely go for mobs at night.
+
+![](https://pp.vk.me/c836335/v836335392/1fab1/tz5HUl3Y4rg.jpg)
+
+Any woman can cook well. In FemiCraft you will find many new food: fast food, juices, salads and even the rusks... Salads restore life and if you eat a lot of salt are to die (seriously, don't eat a lot of salt)! A lot of different additives - salt, mayonnaise, ketchup. Well, just lovely sight! Some foods for cooking a new food can be found in the grass, and some, like salt, are in the mines. Also among the entire food to find a bottle of oil... you can use It as fuel for the stove!
+
+![](https://pp.vk.me/c836335/v836335392/1fcc1/SqOOstDisys.jpg)
+
+FemiCraft it is also a client based on realism, so it changed many of the standard crafts, changed physics some blocks (Dirt and plowed dirt fall down like sand), added mod "PaintingPickCrafted" and partly mod "Better Animations Collection". Also, the client has the mod "Flatlands Extension" (Information about the mod can find your own).
+
+Thank you for your attention!
